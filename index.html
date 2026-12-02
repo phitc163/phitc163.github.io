@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Academic Portfolio of Phi Ta (Ta Cong Phi) — M.Sc. Student in Computer Science at UIT (VNU-HCM), Senior Research Assistant at VITA Lab & Teaching Assistant at FIT, HCMUE." />
+  <title>Phi Ta — Computer Science &amp; AI Researcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: '#FFFFFF',
+            subtle: '#F8F9FA',
+            ink: '#212529',
+            muted: '#5C6670',
+            accent: '#1D4ED8',
+            accentHover: '#1E40AF',
+            accentSoft: '#EFF6FF',
+            line: '#E5E7EB'
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-surface text-ink selection:bg-accentSoft selection:text-accent">
+
+  <!-- Sticky Top Navigation -->
+  <header id="site-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-line transition-shadow">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#about" class="flex items-center gap-2.5 group">
+        <span class="font-heading font-extrabold text-lg text-ink tracking-tight group-hover:text-accent transition-colors">Phi Ta</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+        <a href="#about" class="nav-link hover:text-accent transition-colors">About</a>
+        <a href="#research" class="nav-link hover:text-accent transition-colors">Research</a>
+        <a href="#publications" class="nav-link hover:text-accent transition-colors">Publications</a>
+        <a href="#experience" class="nav-link hover:text-accent transition-colors">Experience</a>
+        <a href="#awards" class="nav-link hover:text-accent transition-colors">Awards &amp; Skills</a>
+        <a href="#contact" class="px-3.5 py-1.5 rounded-lg bg-accent text-white hover:bg-accentHover transition-colors font-medium">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden p-2 rounded-lg text-ink hover:bg-subtle border border-transparent hover:border-line transition-colors">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-line px-5 py-3 space-y-1">
+      <a href="#about" class="mobile-nav-link block py-2 text-sm font-medium text-ink hover:text-accent">About</a>
+      <a href="#research" class="mobile-nav-link block py-2 text-sm font-medium text-ink hover:text-accent">Research</a>
+      <a href="#publications" class="mobile-nav-link block py-2 text-sm font-medium text-ink hover:text-accent">Publications</a>
+      <a href="#experience" class="mobile-nav-link block py-2 text-sm font-medium text-ink hover:text-accent">Experience</a>
+      <a href="#awards" class="mobile-nav-link block py-2 text-sm font-medium text-ink hover:text-accent">Awards &amp; Skills</a>
+      <a href="#contact" class="mobile-nav-link block py-2 text-sm font-semibold text-accent">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero Section (#FFFFFF) -->
+    <section id="about" class="bg-surface py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Left Column (8 cols) -->
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accentSoft text-accent text-xs font-semibold tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-accent"></span>
+              M.Sc. Student in Computer Science · AI Researcher
+            </div>
+
+            <div>
+              <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-ink tracking-tight leading-tight">
+                Phi Ta <span class="text-muted font-semibold text-2xl sm:text-3xl block sm:inline sm:ml-2">(Ta Cong Phi)</span>
+              </h1>
+              <p class="mt-3 text-base sm:text-lg text-muted font-medium">
+                Senior Research Assistant at
+                <a href="https://vitalab.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link font-semibold">VITA Lab</a>
+                &amp; Teaching Assistant at
+                <a href="https://fit.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link font-semibold">FIT, HCMUE</a>
+              </p>
+            </div>
+
+            <p class="text-[15.5px] leading-relaxed text-ink/90">
+              I graduated with a B.Sc. in Computer Science from the
+              <a href="https://fit.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link">Faculty of Information Technology</a>,
+              <a href="https://hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link">Ho Chi Minh City University of Education (HCMUE)</a>
+              in 2025. I am currently pursuing a Master's degree in Computer Science at the
+              <a href="https://en.uit.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link">University of Information Technology (UIT), VNU-HCM</a>
+              under the supervision of
+              <a href="https://scholar.google.com/citations?user=ddyBSkoAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="academic-link">Assoc. Prof. Nguyen Dinh Hien</a>
+              and
+              <a href="https://fit.hcmue.edu.vn/people/nguyen-viet-hung" target="_blank" rel="noopener noreferrer" class="academic-link">Dr. Nguyen Viet Hung</a>,
+              while contributing to research at
+              <a href="https://vitalab.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link">VITA Lab</a>.
+              My work focuses on building reliable, multimodal deep learning models for mental health risk detection, affective computing, and human action recognition.
+            </p>
+
+            <!-- Action Buttons (No Email in Hero) -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="https://scholar.google.com/citations?user=9GZ8_9EAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-accent text-white text-sm font-semibold hover:bg-accentHover transition-colors shadow-sm">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                Google Scholar
+              </a>
+              <a href="https://orcid.org/0009-0006-1642-0298" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-ink text-sm font-semibold border border-line hover:border-accent hover:text-accent transition-colors">
+                <i data-lucide="id-card" class="w-4 h-4 text-emerald-600"></i>
+                ORCID
+              </a>
+              <a href="#publications" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-subtle text-ink text-sm font-semibold border border-line hover:border-accent hover:text-accent transition-colors">
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+                <span id="hero-pub-count">Publications (8)</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column (4 cols): Academic Identity Card with Avatar -->
+          <div class="lg:col-span-4">
+            <div class="rounded-2xl bg-subtle border border-line p-6 space-y-5">
+              <div class="flex flex-col items-center text-center">
+                <div class="w-28 h-28 rounded-full overflow-hidden border-4 border-white shadow-md bg-accentSoft flex items-center justify-center">
+                  <img id="profile-avatar-img" alt="Phi Ta portrait" class="w-full h-full object-cover hidden" />
+                  <div id="profile-avatar-fallback" class="w-full h-full bg-gradient-to-br from-accent to-blue-800 text-white flex flex-col items-center justify-center">
+                    <i data-lucide="user-round" class="w-10 h-10 opacity-90"></i>
+                    <span class="font-heading font-bold text-[11px] tracking-widest mt-0.5 opacity-90">PHI TA</span>
+                  </div>
+                </div>
+                <div class="mt-3.5">
+                  <div class="font-heading font-bold text-ink text-base">Ta Cong Phi</div>
+                  <div class="text-xs text-muted mt-0.5">Ho Chi Minh City, Vietnam</div>
+                  <div class="mt-1.5 flex items-center justify-center gap-3 text-xs">
+                    <a href="https://vitalab.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 font-medium text-accent hover:underline">
+                      VITA Lab
+                      <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                    </a>
+                    <span class="text-line">·</span>
+                    <a href="https://orcid.org/0009-0006-1642-0298" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 font-medium text-emerald-700 hover:underline">
+                      ORCID
+                      <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2.5 pt-2 border-t border-line text-center">
+                <div class="bg-white rounded-xl p-2.5 border border-line/80">
+                  <div id="stat-total-pubs" class="font-heading font-extrabold text-xl text-accent">8</div>
+                  <div class="text-[11px] text-muted font-medium leading-tight mt-0.5">Published &amp; In-Press</div>
+                </div>
+                <div class="bg-white rounded-xl p-2.5 border border-line/80">
+                  <div id="stat-q1-pubs" class="font-heading font-extrabold text-xl text-ink">4</div>
+                  <div class="text-[11px] text-muted font-medium leading-tight mt-0.5">Q1 Scopus Journals</div>
+                </div>
+                <div class="bg-white rounded-xl p-2.5 border border-line/80">
+                  <div class="font-heading font-extrabold text-xl text-ink">10/10</div>
+                  <div class="text-[11px] text-muted font-medium leading-tight mt-0.5">B.Sc. Thesis Score</div>
+                </div>
+              </div>
+
+              <div class="space-y-2.5 pt-2 border-t border-line text-xs">
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="building-2" class="w-4 h-4 text-muted shrink-0 mt-0.5"></i>
+                  <div class="text-muted">
+                    <span class="text-ink font-medium">M.Sc. Institution:</span>
+                    <a href="https://en.uit.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link ml-1">UIT, VNU-HCM</a>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="users" class="w-4 h-4 text-muted shrink-0 mt-0.5"></i>
+                  <div class="text-muted">
+                    <span class="text-ink font-medium">Supervisors:</span>
+                    <a href="https://scholar.google.com/citations?user=ddyBSkoAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="academic-link ml-1">Assoc. Prof. Nguyen Dinh Hien</a>,
+                    <a href="https://fit.hcmue.edu.vn/people/nguyen-viet-hung" target="_blank" rel="noopener noreferrer" class="academic-link">Dr. Nguyen Viet Hung</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Research Interests (#F8F9FA) -->
+    <section id="research" class="bg-subtle py-16 sm:py-20 border-y border-line/80">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink tracking-tight">Research Interests</h2>
+            <p class="mt-2 text-sm text-muted">Click any research pillar below to filter related publications.</p>
+          </div>
+          <div class="text-xs font-medium text-muted bg-white px-3.5 py-2 rounded-lg border border-line">
+            Affiliated with
+            <a href="https://vitalab.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link font-semibold">VITA Lab</a>
+            &amp;
+            <a href="https://fit.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="academic-link font-semibold">FIT – HCMUE</a>
+          </div>
+        </div>
+
+        <div id="research-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Publications (#FFFFFF) -->
+    <section id="publications" class="bg-surface py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink tracking-tight">Publications</h2>
+            <p class="mt-2 text-sm text-muted">
+              Peer-reviewed journal articles and international conference proceedings. Full profile on
+              <a href="https://scholar.google.com/citations?user=9GZ8_9EAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="academic-link font-medium">Google Scholar</a>.
+            </p>
+          </div>
+
+          <div class="relative w-full md:w-72">
+            <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input id="pub-search" type="text" placeholder="Search title, venue, year..." class="w-full pl-9 pr-4 py-2 text-sm bg-subtle border border-line rounded-lg focus:outline-none focus:border-accent focus:bg-white transition-colors" />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Publication categories">
+            <button id="filter-count-all" type="button" data-filter="all" class="pub-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-accent text-white transition-colors">
+              All (8)
+            </button>
+            <button id="filter-count-journal" type="button" data-filter="journal" class="pub-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-subtle text-muted border border-line hover:text-ink transition-colors">
+              Journal Articles (5)
+            </button>
+            <button id="filter-count-conference" type="button" data-filter="conference" class="pub-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-subtle text-muted border border-line hover:text-ink transition-colors">
+              Conference Proceedings (3)
+            </button>
+          </div>
+
+          <div id="active-topic-wrap" class="hidden items-center gap-2">
+            <span class="text-xs text-muted">Topic:</span>
+            <button id="clear-topic-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accentSoft text-accent text-xs font-semibold hover:bg-blue-100 transition-colors">
+              <span id="active-topic-label"></span>
+              <i data-lucide="x" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <div id="publications-container" class="space-y-6"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Experience & Education (#F8F9FA) -->
+    <section id="experience" class="bg-subtle py-16 sm:py-20 border-y border-line/80">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 space-y-16">
+        <div>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink tracking-tight mb-8">Experience</h2>
+          <div id="experience-list" class="space-y-5"></div>
+        </div>
+
+        <div>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink tracking-tight mb-8">Education</h2>
+          <div id="education-list" class="space-y-5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Honors, Awards, Technical Skills & Peer Review (#FFFFFF) -->
+    <section id="awards" class="bg-surface py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <!-- Left Column (7 cols): Honors & Awards -->
+          <div class="lg:col-span-7">
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink tracking-tight mb-7">Honors &amp; Awards</h2>
+            <div id="awards-list" class="space-y-4"></div>
+          </div>
+
+          <!-- Right Column (5 cols): Technical Skills & Peer Review -->
+          <div class="lg:col-span-5">
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink tracking-tight mb-7">Skills &amp; Service</h2>
+            <div class="space-y-6">
+              <div class="p-5 rounded-xl bg-subtle border border-line">
+                <h3 class="font-heading font-bold text-sm text-ink flex items-center gap-2">
+                  <i data-lucide="cpu" class="w-4 h-4 text-accent"></i>
+                  Core AI &amp; Data Pipeline
+                </h3>
+                <div id="skills-core-list" class="mt-3.5 flex flex-wrap gap-2"></div>
+              </div>
+
+              <div class="p-5 rounded-xl bg-subtle border border-line">
+                <h3 class="font-heading font-bold text-sm text-ink flex items-center gap-2">
+                  <i data-lucide="code-2" class="w-4 h-4 text-accent"></i>
+                  Programming &amp; Libraries
+                </h3>
+                <div id="skills-lib-list" class="mt-3.5 flex flex-wrap gap-2"></div>
+              </div>
+
+              <!-- Peer Review (Manually maintained in js/data.js) -->
+              <div id="peer-review" class="p-5 rounded-xl bg-subtle border border-line">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3 class="font-heading font-bold text-sm text-ink flex items-center gap-2">
+                    <i data-lucide="file-check-2" class="w-4 h-4 text-accent"></i>
+                    Peer Review
+                  </h3>
+                  <span id="peer-review-summary-badge" class="px-2.5 py-0.5 rounded-full bg-accentSoft text-accent text-[11px] font-semibold border border-blue-200">
+                    6 reviews · 5 publications/grants
+                  </span>
+                </div>
+                <div class="mt-2 text-[11px] text-muted">
+                  Verified on
+                  <a href="https://orcid.org/0009-0006-1642-0298" target="_blank" rel="noopener noreferrer" class="academic-link font-medium">ORCID (0009-0006-1642-0298)</a>
+                </div>
+                <ul id="peer-review-list" class="mt-3 divide-y divide-line/80 text-xs"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Contact (#F8F9FA) -->
+    <section id="contact" class="bg-subtle py-16 sm:py-20 border-t border-line">
+      <div class="max-w-3xl mx-auto px-5 sm:px-8 text-center">
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink tracking-tight">Get in Touch</h2>
+        <p class="mt-3 text-sm sm:text-base text-muted leading-relaxed">
+          I am open to research collaborations in AI for Healthcare, Affective Computing, and Action Recognition, as well as academic discussions and student mentoring.
+        </p>
+
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+          <a href="mailto:kv.phitc@hcmue.edu.vn" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-accent text-white text-sm font-semibold hover:bg-accentHover transition-colors shadow-sm">
+            <i data-lucide="send" class="w-4 h-4"></i>
+            Email Me
+          </a>
+          <button id="contact-copy-email-btn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-ink text-sm font-semibold border border-line hover:border-accent hover:text-accent transition-colors">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            Copy Email Address
+          </button>
+          <a href="https://scholar.google.com/citations?user=9GZ8_9EAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-ink text-sm font-semibold border border-line hover:border-accent hover:text-accent transition-colors">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+            Google Scholar
+          </a>
+          <a href="https://orcid.org/0009-0006-1642-0298" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-ink text-sm font-semibold border border-line hover:border-accent hover:text-accent transition-colors">
+            <i data-lucide="id-card" class="w-4 h-4 text-emerald-600"></i>
+            ORCID
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t border-line py-7">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+      <div>© 2026 Phi Ta (Ta Cong Phi) · Ho Chi Minh City, Vietnam</div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="https://vitalab.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">VITA Lab</a>
+        <a href="https://fit.hcmue.edu.vn/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">FIT – HCMUE</a>
+        <a href="https://en.uit.edu.vn/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">UIT, VNU-HCM</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-lg bg-ink text-white text-xs font-medium shadow-lg">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
