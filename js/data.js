@@ -16,7 +16,7 @@ window.PORTFOLIO_DATA = {
       hcmue: 'https://hcmue.edu.vn/',
       uit: 'https://en.uit.edu.vn/',
       supervisorHien: 'https://scholar.google.com/citations?user=ddyBSkoAAAAJ&hl=en',
-      supervisorHung: 'https://fit.hcmue.edu.vn/people/nguyen-viet-hung'
+      supervisorHung: 'https://sites.google.com/view/hungnv313'
     },
     bscThesisScore: '10/10'
   },
