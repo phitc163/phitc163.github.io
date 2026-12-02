@@ -13,7 +13,7 @@ window.PORTFOLIO_DATA = {
     location: 'Ho Chi Minh City, Vietnam',
     badge: 'M.Sc. Student in Computer Science · AI Researcher',
     // Đặt ảnh chân dung tại assets/images/avatar.jpg (hoặc dán link ảnh công khai)
-    avatarPath: 'assets/images/avatar.jpg',
+    avatarPath: 'assets/images/avt.png',
     email: 'kv.phitc@hcmue.edu.vn',
     orcidId: '0009-0006-1642-0298',
     orcidUrl: 'https://orcid.org/0009-0006-1642-0298',
