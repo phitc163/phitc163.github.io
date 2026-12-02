@@ -1,10 +1,3 @@
-/**
- * ============================================================================
- * PORTFOLIO DATA — Chỉnh sửa toàn bộ nội dung website tại duy nhất file này.
- * Mọi con số thống kê (số bài báo, số Q1, số lượt peer review...) sẽ tự động tính.
- * ============================================================================
- */
-
 window.PORTFOLIO_DATA = {
   profile: {
     shortName: 'Phi Ta',
@@ -12,15 +5,14 @@ window.PORTFOLIO_DATA = {
     monogram: 'PT',
     location: 'Ho Chi Minh City, Vietnam',
     badge: 'M.Sc. Student in Computer Science · AI Researcher',
-    // Đặt ảnh chân dung tại assets/images/avatar.jpg (hoặc dán link ảnh công khai)
     avatarPath: 'assets/images/avt.png',
     email: 'kv.phitc@hcmue.edu.vn',
     orcidId: '0009-0006-1642-0298',
     orcidUrl: 'https://orcid.org/0009-0006-1642-0298',
     scholarUrl: 'https://scholar.google.com/citations?user=9GZ8_9EAAAAJ&hl=en',
     links: {
-      vitaLab: 'https://vitalab.hcmue.edu.vn/',
-      fitHcmue: 'https://fit.hcmue.edu.vn/',
+      vitaLab: 'https://vitalab.hcmue.edu.vn/members/ta-cong-phi',
+      fitHcmue: 'https://fit.hcmue.edu.vn/en/people/ta-cong-phi',
       hcmue: 'https://hcmue.edu.vn/',
       uit: 'https://en.uit.edu.vn/',
       supervisorHien: 'https://scholar.google.com/citations?user=ddyBSkoAAAAJ&hl=en',
@@ -261,11 +253,9 @@ window.PORTFOLIO_DATA = {
   skills: {
     corePipeline: [
       'Data Preprocessing',
-      'Exploratory Data Analysis (EDA)',
       'Feature Engineering',
       'Deep Learning & ML Modeling',
-      'Multimodal Fusion',
-      'Recommendation Systems'
+      'Multimodal Fusion'
     ],
     libraries: [
       { name: 'Python', primary: true },
